@@ -19,9 +19,7 @@ class Reading(BaseModel):
     timestamp: datetime | None = None
 
 
-@app.get("/health")
-def health():
-    return {"status": "ok", "service": SERVICE_NAME}
+    return {"status": "ok", "service": SERVICE_NAME, "version": "v2"}
 
 
 @app.post("/readings", status_code=201)
