@@ -25,7 +25,7 @@ spec:
         runAsUser: 10001
       containers:
         - name: aq-service
-          image: ghcr.io/noviabella01/aq-service:sha-7648926
+          image: ghcr.io/noviabella01/aq-service:sha-aacc7a1
           # Mengubah baris ini lalu commit = merilis versi baru (GitOps).
           imagePullPolicy: IfNotPresent
           ports:
