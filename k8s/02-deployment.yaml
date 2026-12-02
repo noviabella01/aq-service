@@ -25,7 +25,7 @@ spec:
         runAsUser: 10001
       containers:
         - name: aq-service
-          # Ganti OWNER (huruf kecil) dan tag dengan hasil CI terakhir, misalnya sha-1a2b3c4.
+          image: ghcr.io/noviabella01/aq-service:sha-aacc7a1
           # Mengubah baris ini lalu commit = merilis versi baru (GitOps).
           image: ghcr.io/noviabella01/aq-service:sha-0000000
           imagePullPolicy: IfNotPresent
