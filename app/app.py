@@ -18,8 +18,10 @@ class Reading(BaseModel):
     pm25: float = Field(..., ge=0, le=1000, description="PM2.5 dalam µg/m³")
     timestamp: datetime | None = None
 
-
+@app.get("/health")
+def health():
     return {"status": "ok", "service": SERVICE_NAME, "version": "v2"}
+    
 
 
 @app.post("/readings", status_code=201)
