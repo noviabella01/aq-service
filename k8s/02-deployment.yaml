@@ -27,7 +27,6 @@ spec:
         - name: aq-service
           image: ghcr.io/noviabella01/aq-service:sha-aacc7a1
           # Mengubah baris ini lalu commit = merilis versi baru (GitOps).
-          image: ghcr.io/noviabella01/aq-service:sha-0000000
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
